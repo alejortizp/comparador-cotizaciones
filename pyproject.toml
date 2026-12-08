@@ -1,0 +1,13 @@
+[project]
+name = "quotecompare"
+version = "0.1.0"
+description = "Prueba técnica: comparación de cotizaciones de generadores con trazabilidad a la fuente (datos ficticios)."
+requires-python = ">=3.10"
+dependencies = []  # ejecución solo con biblioteca estándar
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
