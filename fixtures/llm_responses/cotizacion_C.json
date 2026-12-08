@@ -1,0 +1,47 @@
+{
+  "_nota": "Respuesta SIMULADA escrita a mano para la demo. No proviene de un modelo real. Esta respuesta cita a propósito un fragmento que NO existe en el documento (garantía), para mostrar el rechazo.",
+  "fields": {
+    "power_value": {
+      "status": "encontrado",
+      "value": "1250",
+      "line": 4,
+      "fragment": "1.250 kW COP"
+    },
+    "power_unit": {
+      "status": "encontrado",
+      "value": "kW",
+      "line": 4,
+      "fragment": "1.250 kW COP"
+    },
+    "power_rating": {
+      "status": "encontrado",
+      "value": "COP",
+      "line": 4,
+      "fragment": "1.250 kW COP"
+    },
+    "price_amount": {
+      "status": "encontrado",
+      "value": "170000",
+      "line": 7,
+      "fragment": "EUR 170.000"
+    },
+    "currency": {
+      "status": "encontrado",
+      "value": "EUR",
+      "line": 7,
+      "fragment": "EUR 170.000"
+    },
+    "delivery_days": {
+      "status": "encontrado",
+      "value": 35,
+      "line": 8,
+      "fragment": "Entrega en 35 días"
+    },
+    "warranty_months": {
+      "status": "encontrado",
+      "value": 24,
+      "line": 9,
+      "fragment": "Garantía: 24 meses"
+    }
+  }
+}

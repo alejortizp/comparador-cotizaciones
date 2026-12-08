@@ -1,0 +1,47 @@
+{
+  "_nota": "Respuesta SIMULADA escrita a mano para la demo. No proviene de un modelo real.",
+  "fields": {
+    "power_value": {
+      "status": "encontrado",
+      "value": "1200",
+      "line": 5,
+      "fragment": "1.200 kW COP"
+    },
+    "power_unit": {
+      "status": "encontrado",
+      "value": "kW",
+      "line": 5,
+      "fragment": "1.200 kW COP"
+    },
+    "power_rating": {
+      "status": "encontrado",
+      "value": "COP",
+      "line": 5,
+      "fragment": "1.200 kW COP"
+    },
+    "price_amount": {
+      "status": "encontrado",
+      "value": "185000",
+      "line": 6,
+      "fragment": "USD 185.000"
+    },
+    "currency": {
+      "status": "encontrado",
+      "value": "USD",
+      "line": 6,
+      "fragment": "USD 185.000"
+    },
+    "delivery_days": {
+      "status": "encontrado",
+      "value": 21,
+      "line": 7,
+      "fragment": "Entrega: 21 días"
+    },
+    "warranty_months": {
+      "status": "encontrado",
+      "value": 12,
+      "line": 8,
+      "fragment": "Garantía: 12 meses"
+    }
+  }
+}

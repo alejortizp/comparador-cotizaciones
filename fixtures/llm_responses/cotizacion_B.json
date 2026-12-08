@@ -1,0 +1,44 @@
+{
+  "_nota": "Respuesta SIMULADA escrita a mano para la demo. No proviene de un modelo real.",
+  "fields": {
+    "power_value": {
+      "status": "encontrado",
+      "value": "1500",
+      "line": 5,
+      "fragment": "1.500 kVA PRP"
+    },
+    "power_unit": {
+      "status": "encontrado",
+      "value": "kVA",
+      "line": 5,
+      "fragment": "1.500 kVA PRP"
+    },
+    "power_rating": {
+      "status": "encontrado",
+      "value": "PRP",
+      "line": 5,
+      "fragment": "1.500 kVA PRP"
+    },
+    "price_amount": {
+      "status": "encontrado",
+      "value": "160000",
+      "line": 6,
+      "fragment": "USD 160.000"
+    },
+    "currency": {
+      "status": "encontrado",
+      "value": "USD",
+      "line": 6,
+      "fragment": "USD 160.000"
+    },
+    "delivery_days": {
+      "status": "encontrado",
+      "value": 14,
+      "line": 6,
+      "fragment": "entrega se realiza en 14 días"
+    },
+    "warranty_months": {
+      "status": "no_mencionado"
+    }
+  }
+}
